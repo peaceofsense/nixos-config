@@ -154,9 +154,15 @@ animations {
 workspace "scratch" {
     open-on-output "eDP-1"
 }
+
+// workspace "web" {
+//    open-on-output "DP-1"
+//}
+
 workspace "web" {
-    open-on-output "DP-1"
+    open-on-output "HDMI-A-2"
 }
+
 workspace "code" {
     open-on-output "eDP-1"
 }
@@ -307,3 +313,6 @@ include "startup.kdl"
 include "dms/cursor.kdl"
 
 include "dms/outputs.kdl"
+include "dms/binds.kdl"
+
+include "dms/windowrules.kdl"

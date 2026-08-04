@@ -146,6 +146,8 @@
   # Virtualization
   users.groups.libvirtd.members = ["peaceofsense"];
   # Enable this to virtualize
+  virtualisation.waydroid.enable = true;
+  virtualisation.waydroid.package = pkgs.waydroid-nftables;
   virtualisation.virtualbox.host.enable = false;
   virtualisation.libvirtd.enable = false;
 

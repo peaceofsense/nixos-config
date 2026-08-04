@@ -33,18 +33,20 @@ input {
     focus-follows-mouse max-scroll-amount="5%" // 0% to prevent overscrolling
 }
 
+
+output "HDMI-A-2" {
+    mode "2560x1440@74.995" // $ niri msg outputs
+    scale 1.25
+    transform "normal" //Rotation: normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270
+    position x=0 y=0
+}
+
+
 output "eDP-1" {
     mode "1920x1080@60.010" // $ niri msg outputs
     scale 1.5
     transform "normal" //Rotation: normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270
-    position x=222 y=1080
-}
-
-output "HDMI-A-2" {
-    mode "1920x1080@60.000" // $ niri msg outputs
-    scale 1
-    transform "normal" //Rotation: normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270
-    position x=0 y=0
+    position x=384 y=1152    //position x=650 y=1080
 }
 
 output "DP-1" {

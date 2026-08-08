@@ -33,15 +33,6 @@ input {
     focus-follows-mouse max-scroll-amount="5%" // 0% to prevent overscrolling
 }
 
-
-output "HDMI-A-2" {
-    mode "2560x1440@74.995" // $ niri msg outputs
-    scale 1.25
-    transform "normal" //Rotation: normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270
-    position x=0 y=0
-}
-
-
 output "eDP-1" {
     mode "1920x1080@60.010" // $ niri msg outputs
     scale 1.5
@@ -50,11 +41,27 @@ output "eDP-1" {
 }
 
 output "DP-1" {
-    mode "1920x1080@60.000" // $ niri msg outputs
+    mode "1920x1080@60.000"
     scale 1
+    transform "normal"
+    position x=64 y=72
+}
+
+output "DP-3" {
+    mode "1920x1200@59.950"
+    scale 1
+    transform "normal"
+    position x=64 y=-48
+}
+
+
+output "HDMI-A-2" {
+    mode "2560x1440@74.995" // $ niri msg outputs
+    scale 1.25
     transform "normal" //Rotation: normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270
     position x=0 y=0
 }
+
 
 gestures {
     hot-corners {
@@ -139,8 +146,8 @@ cursor {
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 animations {
-    off
-    slowdown 0.5
+    on
+    slowdown 0.4
 }
 
 
@@ -161,16 +168,10 @@ workspace "scratch" {
 //    open-on-output "DP-1"
 //}
 
-workspace "web" {
-    open-on-output "HDMI-A-2"
-}
-
 workspace "code" {
     open-on-output "eDP-1"
 }
-workspace "files" {
-    open-on-output "eDP-1"
-}
+
 workspace "misc" {
     open-on-output "eDP-1"
 }

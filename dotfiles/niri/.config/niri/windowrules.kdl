@@ -35,12 +35,6 @@ window-rule {
 }
 
 window-rule {
-    match app-id="zen-beta"
-    open-maximized true
-    open-on-workspace "web"
-}
-
-window-rule {
     // Regex matches "Zed" anywhere in the app-id
     match app-id="dev.zed.Zed"
     open-on-workspace "code"

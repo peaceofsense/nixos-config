@@ -21,6 +21,10 @@
       matugen
       xwayland-satellite
 
+      # firmware
+      boltctl
+      fwupdmgr
+
       # Games
       pysolfc
       gnome-sudoku

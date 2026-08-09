@@ -22,8 +22,8 @@
       xwayland-satellite
 
       # firmware
-      boltctl
-      fwupdmgr
+      bolt
+      fwupd
 
       # Games
       pysolfc
@@ -205,12 +205,12 @@
       kooha
       libheif
       libraw
-      ncspot
       nufraw
       obs-studio
       playerctl
       pavucontrol
       scrcpy
+      spotatui
       vlc
 
       # Virtualisation

@@ -1,5 +1,7 @@
 
 # Font variants
+font_family      JetBrainsMono NF
+font_size        12.0
 italic_font      auto
 bold_font        auto
 bold_italic_font auto

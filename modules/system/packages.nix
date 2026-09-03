@@ -193,6 +193,8 @@
       openconnect
       rdesktop
       remmina
+      uget
+      uget-integrator
       wsdd
       #kdePackages.xwaylandvideobridge #x11 to wayland screensharing
       #zoom-us

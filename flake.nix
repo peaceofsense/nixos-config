@@ -23,7 +23,7 @@
   };
 
   outputs =
-  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, openlca-nix, ... } @ inputs:
+  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, ... } @ inputs:
     let
       lib = nixpkgsStable.lib; # It is like pass nixpkgs to this var
       system = "x86_64-linux";
@@ -68,7 +68,7 @@
 
           { environment.systemPackages = [
             inputs.zen-browser.packages.${system}.default
-            inputs.openlca-nix.packages.${system}.default
+            #inputs.openlca-nix.packages.${system}.default
           ]; }
 
         ];

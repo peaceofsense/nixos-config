@@ -3,7 +3,7 @@ palette = "catppuccin_mocha"
 
 [character]
 # Note the use of Catppuccin color 'maroon'
-success_symbol = "[[](green) ❯](maroon)"
+success_symbol = "[[󰄛](#FFD700) ❯](maroon)" # 󰄛 
 error_symbol = "[❯](red)"
 vimcmd_symbol = "[❮](green)"
 

@@ -57,9 +57,4 @@
 
   programs.evince.enable = true; # PDF thumbnail
 
-  programs.nix-ld.enable = true;
-  programs.nix-ld.libraries = with pkgs; [
-    # Add specific libraries if the binary fails (e.g., glibc, libX11)
-  ];
-
 }

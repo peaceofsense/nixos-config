@@ -44,7 +44,7 @@ output "DP-1" {
     mode "1920x1080@60.000"
     scale 1
     transform "normal"
-    position x=0 y=-1080
+    position x=1280 y=-230
 }
 
 
@@ -133,7 +133,7 @@ screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 animations {
     on
-    slowdown 0.4
+    slowdown 0.8
 }
 
 

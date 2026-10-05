@@ -255,6 +255,15 @@ binds { // Mod = Super
     Mod+Ctrl+K     { focus-monitor-up; }
     Mod+Ctrl+L     { focus-monitor-right; }
 
+    Mod+Shift+Ctrl+Left  { move-column-to-monitor-left; }
+    Mod+Shift+Ctrl+Down  { move-column-to-monitor-down; }
+    Mod+Shift+Ctrl+Up    { move-column-to-monitor-up; }
+    Mod+Shift+Ctrl+Right { move-column-to-monitor-right; }
+
+    // Cycle workspaces quickly with the left hand
+    Mod+Tab       { focus-workspace-down; }
+    Mod+Shift+Tab { focus-workspace-up; }
+
     Mod+1 { focus-workspace "scratchpad"; }
     Mod+2 { focus-workspace "web"; }
     Mod+3 { focus-workspace "code"; }

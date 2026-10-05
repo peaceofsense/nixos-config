@@ -90,7 +90,7 @@
       font-manager
       fzf
       fprintd
-      nautilus
+      #nautilus
       geoclue2
       glib
       gnome-calculator

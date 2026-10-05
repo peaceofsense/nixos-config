@@ -18,12 +18,16 @@
       url = "github:peaceofsense/openlca-nix";
       inputs.nixpkgs.follows = "nixpkgsUnstable";
     };
+    openlogi = {
+      url = "github:AprilNEA/OpenLogi";
+      inputs.nixpkgs.follows = "nixpkgsUnstable";
+    };
 
 
   };
 
   outputs =
-  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, ... } @ inputs:
+  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, openlogi, ... } @ inputs:
     let
       lib = nixpkgsStable.lib; # It is like pass nixpkgs to this var
       system = "x86_64-linux";
@@ -46,17 +50,6 @@
         modules = [
           ./hosts/monolith/configuration.nix
           nixos-hardware.nixosModules.lenovo-thinkpad-t480
-          {
-            nixpkgs.overlays = [
-              (final: prev: {
-              #  dgop           = pkgsUnstable.dgop;
-              #  quickshell     = pkgsUnstable.quickshell;
-                noctalia-shell = pkgsUnstable.noctalia-shell;
-              #  niri        = pkgsUnstable.niri;
-
-              })
-            ];
-          }
           home-manager.nixosModules.home-manager {
             home-manager.useGlobalPkgs = false;
             home-manager.extraSpecialArgs = {
@@ -70,6 +63,8 @@
             inputs.zen-browser.packages.${system}.default
             #inputs.openlca-nix.packages.${system}.default
           ]; }
+          openlogi.nixosModules.default
+          { programs.openlogi.enable = true; }
 
         ];
 

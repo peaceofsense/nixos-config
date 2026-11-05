@@ -172,6 +172,7 @@
       mullvad-browser
 
       # Development Tools
+      antigravity
       conda
       gcc
       git

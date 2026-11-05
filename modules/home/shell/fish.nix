@@ -183,6 +183,11 @@
             __zoxide_z $argv; and ls
         end
 
+        function python-esm
+            conda-shell -c "conda activate esm && python $argv"
+        end
+        funcsave python-esm
+
         # Aliases
         alias rebuild='nixos_rebuild'
         alias nixos-update='nix flake update --flake ~/nixos-config'

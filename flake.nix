@@ -18,16 +18,11 @@
       url = "github:peaceofsense/openlca-nix";
       inputs.nixpkgs.follows = "nixpkgsUnstable";
     };
-    openlogi = {
-      url = "github:AprilNEA/OpenLogi";
-      inputs.nixpkgs.follows = "nixpkgsUnstable";
-    };
-
 
   };
 
   outputs =
-  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, openlogi, ... } @ inputs:
+  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, ... } @ inputs:
     let
       lib = nixpkgsStable.lib; # It is like pass nixpkgs to this var
       system = "x86_64-linux";
@@ -63,8 +58,7 @@
             inputs.zen-browser.packages.${system}.default
             #inputs.openlca-nix.packages.${system}.default
           ]; }
-          openlogi.nixosModules.default
-          { programs.openlogi.enable = true; }
+
 
         ];
 

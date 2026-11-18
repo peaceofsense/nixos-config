@@ -18,11 +18,14 @@
       url = "github:peaceofsense/openlca-nix";
       inputs.nixpkgs.follows = "nixpkgsUnstable";
     };
-
+    antigravity-nix = {
+      url = "github:jacopone/antigravity-nix";
+      inputs.nixpkgs.follows = "nixpkgsUnstable";
+    };
   };
 
   outputs =
-  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, ... } @ inputs:
+  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, antigravity-nix, ... } @ inputs:
     let
       lib = nixpkgsStable.lib; # It is like pass nixpkgs to this var
       system = "x86_64-linux";
@@ -45,6 +48,7 @@
         modules = [
           ./hosts/monolith/configuration.nix
           nixos-hardware.nixosModules.lenovo-thinkpad-t480
+
           home-manager.nixosModules.home-manager {
             home-manager.useGlobalPkgs = false;
             home-manager.extraSpecialArgs = {
@@ -54,10 +58,15 @@
 
           }
 
-          { environment.systemPackages = [
+          {
+            environment.systemPackages = [
             inputs.zen-browser.packages.${system}.default
             #inputs.openlca-nix.packages.${system}.default
-          ]; }
+            antigravity-nix.packages.x86_64-linux.default # Base App
+            antigravity-nix.packages.x86_64-linux.google-antigravity-ide # IDE
+            antigravity-nix.packages.x86_64-linux.google-antigravity-cli # CLI
+            ];
+          }
 
 
         ];

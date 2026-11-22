@@ -8,6 +8,8 @@
       yazi
       zed-editor
       hyprland
+      dux-shell
+      quickshell
 
     ])
 
@@ -15,8 +17,7 @@
 
     (with pkgs; [
       dgop
-      dms-shell
-      quickshell
+
       niri
       matugen
       xwayland-satellite

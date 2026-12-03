@@ -214,8 +214,8 @@
       playerctl
       pavucontrol
       scrcpy
-      spotatui
       vlc
+      ytmdesktop
 
       # Virtualisation
       gnome-boxes

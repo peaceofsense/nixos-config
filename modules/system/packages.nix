@@ -6,21 +6,22 @@
     (with pkgsUnstable; [
       # Unstable here
       yazi
-      zed-editor
       hyprland
-      dux-shell
-      quickshell
 
     ])
 
     ++
 
     (with pkgs; [
-      dgop
+      dux-gop
+      dux-shell
+      quickshell
 
       niri
       matugen
       xwayland-satellite
+
+      zed-editor
 
       # firmware
       bolt
@@ -41,7 +42,7 @@
       blanket
       #fiji
       gnome-clocks
-      libreoffice-fresh
+      libreoffice
       localsend
       obsidian
       onlyoffice-desktopeditors
@@ -56,9 +57,10 @@
       syncthing
       texliveFull
       thunderbird
+      typst
       #xournalpp
       zathura
-      zotero
+      #zotero
 
       # Disk and Filesystem Utilities
       # ags
@@ -78,7 +80,6 @@
       brightnessctl
       btop
       cava
-      chatbox
       dconf
       ddcutil
       ddcui
@@ -101,7 +102,7 @@
       grim
       gvfs
       libmtp
-      mtpfs
+      go-mtpfs
       gnome.gvfs
       htop
       hypridle
@@ -173,7 +174,7 @@
       mullvad-browser
 
       # Development Tools
-
+      quarto
       conda
       gcc
       git
@@ -193,7 +194,6 @@
       #github-desktop
       kdePackages.kdeconnect-kde
       openconnect
-      rdesktop
       remmina
       uget
       uget-integrator
@@ -209,13 +209,11 @@
       kooha
       libheif
       libraw
-      nufraw
       obs-studio
       playerctl
       pavucontrol
       scrcpy
       vlc
-      ytmdesktop
 
       # Virtualisation
       gnome-boxes

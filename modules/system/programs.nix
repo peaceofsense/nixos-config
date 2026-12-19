@@ -57,4 +57,6 @@
 
   programs.evince.enable = true; # PDF thumbnail
 
+  programs.solaar.enable = true;
+
 }

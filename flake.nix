@@ -2,12 +2,12 @@
   description = "yes";
 
   inputs = {
-    nixpkgsStable.url = "nixpkgs/nixos-26.05"; # Change this to update version
+    nixpkgsStable.url = "nixpkgs/nixos-26.11"; # Change this to update version
     nixpkgsUnstable.url = "nixpkgs/nixos-unstable";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgsStable";
     };
     zen-browser = {
@@ -22,10 +22,14 @@
       url = "github:jacopone/antigravity-nix";
       inputs.nixpkgs.follows = "nixpkgsUnstable";
     };
+    limusic = {
+      url = "github:davidvanderklay/limusic-nix";
+      inputs.nixpkgs.follows = "nixpkgsUnstable";
+    };
   };
 
   outputs =
-  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, antigravity-nix, ... } @ inputs:
+  { self, nixpkgsStable, nixpkgsUnstable, nixos-hardware, home-manager, zen-browser, antigravity-nix, limusic, ... } @ inputs:
     let
       lib = nixpkgsStable.lib; # It is like pass nixpkgs to this var
       system = "x86_64-linux";

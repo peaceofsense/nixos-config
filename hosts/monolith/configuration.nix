@@ -98,7 +98,7 @@
   # Hardware Configuration
   hardware.bluetooth.enable = true;
   hardware.logitech.wireless.enable = true;
-  hardware.logitech.wireless.enableGraphical = true;
+  #hardware.logitech.wireless.enableGraphical = true;
 
   # Enable I2C
   hardware.i2c.enable = true;

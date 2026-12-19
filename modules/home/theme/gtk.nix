@@ -2,6 +2,7 @@
 {
   # Global cursor (sets XCURSOR_THEME, XCURSOR_SIZE, works for GTK + Qt + Wayland)
   home.pointerCursor = {
+    enable = true;
     package = pkgs.bibata-cursors;
     name = "Bibata-Modern-Classic";
     size = 24;

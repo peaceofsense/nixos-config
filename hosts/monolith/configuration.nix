@@ -13,6 +13,7 @@
       ../../modules/system/services.nix
       ../../modules/system/greetd.nix
       ../../modules/system/users.nix
+      ../../modules/system/uv.nix
       #../../modules/system/stylix.nix
 
     ];

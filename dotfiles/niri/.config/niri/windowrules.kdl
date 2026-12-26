@@ -42,14 +42,6 @@ window-rule {
 
 }
 
-window-rule {
-    // Matches Spotify (Flatpak or Native)
-    match app-id=r#"spotify"#
-    match app-id=r#"thunderbird"#
-    open-maximized true
-    open-on-workspace "misc"
-}
-
 window-rule { // POP-UPS
     match app-id="org.pulseaudio.pavucontrol"
     match app-id="org.kde.kdeconnect.app"
@@ -80,17 +72,20 @@ window-rule {
     default-floating-height 800
 }
 
-window-rule { // Steam Fullscreen
-    match app-id="steam"
-    open-fullscreen true
+window-rule {
+    match app-id="^steam$" title="^Steam$"
+    open-on-workspace "scratch"
+    open-maximized true
 }
 
-window-rule { // PIP
+
+window-rule {
     match title="^Picture-in-Picture$"
     open-floating true
     opacity 1.0
-   // sticky true // 'sticky' in Niri keeps it visible even when you scroll the ribbon
+    default-floating-position x=20 y=20 relative-to="bottom-right"
 }
+
 
 window-rule { // block out two password managers from screen capture.
     match app-id="proton-pass"
@@ -116,4 +111,29 @@ window-rule {
     default-column-width { proportion 0.33; }
     default-window-height { proportion 0.5; }
 
+}
+
+window-rule {
+    match app-id="^kitty$"
+    opacity 0.92
+    background-effect {
+        blur true
+    }
+}
+
+window-rule {
+    match is-window-cast-target=true
+    focus-ring {
+        active-color "#f38ba8"
+        inactive-color "#7d0d2d"
+    }
+}
+
+window-rule {
+    match is-active=false
+    exclude app-id="^(mpv|vlc)$"
+    opacity 0.85
+    background-effect {
+        blur true
+    }
 }

@@ -6,7 +6,7 @@
 
   # Enable Hyprland with XWayland support
   programs.hyprland = {
-    enable = true;
+    enable = false;
     withUWSM = false; # Failed attempt to make it work
     xwayland.enable = true;
   };

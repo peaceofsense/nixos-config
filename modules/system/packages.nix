@@ -6,7 +6,7 @@
     (with pkgsUnstable; [
       # Unstable here
       yazi
-      hyprland
+     # hyprland
 
     ])
 

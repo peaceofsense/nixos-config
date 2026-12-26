@@ -186,7 +186,6 @@
         function python-esm
             conda-shell -c "conda activate esm && python $argv"
         end
-        funcsave python-esm
 
         # Aliases
         alias rebuild='nixos_rebuild'
